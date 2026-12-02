@@ -488,7 +488,6 @@ Overtime, GDN was implemented and / or modified slightly across various large pr
   <img src="/posts/post_two/kimi_linear.png" alt="Kimi Linear hybrid KDA and MLA blocks" />
 </div>
 
-
 Here is the simple torch implementation of GDN: 
 ```python
 import torch
