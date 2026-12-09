@@ -78,9 +78,9 @@ p { margin-bottom: 12px; }
 .avatar {
   position: relative;
   float: left;
-  width: 110px;
-  height: 110px;
-  margin: 4px 26px 12px 0;
+  width: 150px;
+  height: 150px;
+  margin: 4px 28px 14px 0;
   padding: 0;
   border: 0;
   background: none;
