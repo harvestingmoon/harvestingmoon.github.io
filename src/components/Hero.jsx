@@ -1,13 +1,22 @@
+import { useState } from 'react';
 import { contactLinks } from '../data';
 
 export default function Hero() {
+  const [revealed, setRevealed] = useState(false);
+
   return (
     <header style={{ marginBottom: 36 }}>
-      <img
-        src="/profile.png"
-        alt="Lee Wen Yeong"
-        className="profile-img"
-      />
+      <button
+        type="button"
+        className="avatar"
+        onClick={() => setRevealed((v) => !v)}
+        aria-pressed={revealed}
+        aria-label={revealed ? 'Show the blurred photo' : 'Show the clear photo'}
+        title={revealed ? 'Click to blur' : 'Click to reveal'}
+      >
+        <img src="/profile_blur.png" alt="Lee Wen Yeong" />
+        <img src="/profile.png" alt="" className="sharp" aria-hidden="true" />
+      </button>
       <h1 style={{ fontSize: 24, fontWeight: 700, marginBottom: 4 }}>
         Lee Wen Yeong
       </h1>

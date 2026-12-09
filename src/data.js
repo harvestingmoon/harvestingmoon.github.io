@@ -3,6 +3,8 @@ export const contactLinks = [
   { label: 'writing', href: '#/blog' },
   { label: 'linkedin', href: 'https://www.linkedin.com/in/wen-yeong-lee-979a01256/' },
   { label: 'github', href: 'https://github.com/harvestingmoon' },
+  { label: 'researchgate', href: 'https://www.researchgate.net/scientific-contributions/Wen-Yeong-Lee-2370994847' },
+  { label: 'x', href: 'https://x.com/allAboutPie' },
 ];
 
 export const mentors = [

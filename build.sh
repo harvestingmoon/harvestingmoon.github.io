@@ -18,6 +18,6 @@ node node_modules/vite/bin/vite.js build        # -> dist/
 rm -rf assets
 cp -R dist/assets assets                        # built JS/CSS into the repo root
 cp dist/index.html index.html                   # built HTML into the repo root
-cp dist/profile.png profile.png
+cp dist/*.png .                                 # avatars into the repo root
 
 echo "rebuilt: index.html, assets/ (papers/, posts/ and src/ are served as-is)"
