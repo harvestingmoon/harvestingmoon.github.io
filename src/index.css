@@ -123,6 +123,25 @@ p { margin-bottom: 12px; }
 .post-body h1 { font-size: 20px; font-weight: 700; margin: 32px 0 10px; }
 .post-body h2 { font-size: 16px; text-transform: none; letter-spacing: 0; color: var(--fg); margin: 28px 0 10px; padding-bottom: 0; border: none; }
 .post-body h3 { font-size: 15px; font-weight: 600; margin: 22px 0 8px; }
+/* current section, pinned at the top once its heading scrolls away */
+.section-bar {
+  position: fixed;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: 46%;
+  padding: 4px 12px;
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--muted);
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  z-index: 18;
+}
+
 /* "back to contents" control injected into each section heading (src/components/PostContents.jsx) */
 .post-body .to-contents {
   float: right;
