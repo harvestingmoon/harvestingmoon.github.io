@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react';
 
 // Keeps the section you are reading visible at the top once its heading has
-// scrolled off screen. Hidden while the heading itself is still in view.
+// scrolled off screen. Hidden while the heading itself is still in view, and
+// clicking it jumps back to the start of that section.
 export default function PostSectionBar({ bodyRef, slug }) {
-  const [label, setLabel] = useState(null);
+  const [current, setCurrent] = useState(null);
 
   useEffect(() => {
     const el = bodyRef.current;
@@ -11,13 +12,11 @@ export default function PostSectionBar({ bodyRef, slug }) {
     const headings = Array.from(el.querySelectorAll('h2'));
 
     const onScroll = () => {
-      let current = null;
+      let active = null;
       headings.forEach((h) => {
-        if (h.getBoundingClientRect().bottom < 0) {
-          current = h.innerText.replace('↑ contents', '').trim();
-        }
+        if (h.getBoundingClientRect().top <= 4) active = h;
       });
-      setLabel(current);
+      setCurrent(active);
     };
 
     onScroll();
@@ -25,6 +24,15 @@ export default function PostSectionBar({ bodyRef, slug }) {
     return () => window.removeEventListener('scroll', onScroll);
   }, [bodyRef, slug]);
 
-  if (!label) return null;
-  return <div className="section-bar">{label}</div>;
+  if (!current) return null;
+  return (
+    <button
+      type="button"
+      className="section-bar"
+      title="Jump to the start of this section"
+      onClick={() => current.scrollIntoView({ behavior: 'smooth', block: 'start' })}
+    >
+      {current.innerText.replace('↑ contents', '').trim()}
+    </button>
+  );
 }
