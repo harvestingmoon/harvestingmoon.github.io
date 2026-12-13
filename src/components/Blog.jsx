@@ -60,9 +60,12 @@ export default function Blog({ path }) {
     const anchor = href.slice(1);
     // a bare #anchor must never reach the router, even if the id has drifted
     e.preventDefault();
+    const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
     const target =
       document.getElementById(anchor) ||
-      Array.from(document.querySelectorAll('.post-body [id]')).find((el) => el.id.startsWith(anchor));
+      Array.from(document.querySelectorAll('.post-body [id]')).find(
+        (el) => el.id === anchor || norm(el.id) === norm(anchor) || el.id.startsWith(anchor),
+      );
     target?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
 

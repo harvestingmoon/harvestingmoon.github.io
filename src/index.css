@@ -205,8 +205,9 @@ p { margin-bottom: 12px; }
   .post-body .img-row { flex-direction: column; }
   .post-body .img-row img { width: 100%; }
 }
-.post-body table { width: 100%; border-collapse: collapse; margin-bottom: 16px; font-size: 14px; }
-.post-body th, .post-body td { border-bottom: 1px solid var(--line); padding: 6px 8px; text-align: left; }
+.post-body table { width: 100%; border-collapse: collapse; margin: 0 auto 18px; font-size: 13px; }
+.post-body th, .post-body td { border-bottom: 1px solid var(--line); padding: 6px 8px; text-align: center; vertical-align: top; }
+.post-body th { font-weight: 600; }
 .post-body hr { border: none; border-top: 1px solid var(--line); margin: 24px 0; }
 
 /* reactions at the end of a post (src/components/PostReactions.jsx) */
