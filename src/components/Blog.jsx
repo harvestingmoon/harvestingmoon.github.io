@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { posts, renderBody } from '../blog';
 import PostToc from './PostToc';
 import PostReactions from './PostReactions';
+import PostContents from './PostContents';
 
 export default function Blog({ path }) {
   const slug = path.replace(/^#\/blog\/?/, '');
@@ -89,6 +90,7 @@ export default function Blog({ path }) {
         />
         <PostReactions slug={post.slug} />
         <PostToc bodyRef={bodyRef} slug={post.slug} />
+        {post.contents && <PostContents bodyRef={bodyRef} slug={post.slug} />}
         {zoom && (
           <div
             className="lightbox"

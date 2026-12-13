@@ -2,6 +2,7 @@
 title: loopity loop transformers 
 date: 2026-12-03
 summary: about loop transformers
+contents: true
 ---
 
 

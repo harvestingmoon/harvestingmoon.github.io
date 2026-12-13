@@ -19,7 +19,14 @@ export const posts = Object.entries(files)
   .map(([path, raw]) => {
     const [meta, body] = splitFrontMatter(raw);
     const slug = path.split('/').pop().replace(/\.md$/, '');
-    return { slug, body, title: meta.title || slug, date: meta.date || '', summary: meta.summary || '' };
+    return {
+      slug,
+      body,
+      title: meta.title || slug,
+      date: meta.date || '',
+      summary: meta.summary || '',
+      contents: meta.contents === 'true',
+    };
   })
   .sort((a, b) => b.date.localeCompare(a.date));
 

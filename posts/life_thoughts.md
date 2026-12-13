@@ -16,17 +16,15 @@ This is by no means an exhaustive list, and most of it happened through trial an
 
 
 ```
-
-For a tiny corner of Telegram talking about inference optimization and model internals, seeing that many people stick around to read dry technical breakdowns feels nice.
+talking about inference optimization and model internals, seeing that many people stick around to read dry technical breakdowns feels nice.
 
 ```
-
 2. published 2 research papers (which opened my eyes to the world of inference research (also made me realise how slow and tedious research can get))
 
 
 ```
 
-Going through the full cycle from initial idea to final submission shows you how inference research actually works in practice, while also giving you a sobering look at how unglamorous academic publishing really is behind the scenes.
+ from initial idea to final submission shows you how inference research actually works in practice, while also giving you a sobering look at how unglamorous academic publishing really is behind the scenes.
 
 ```
 
@@ -35,7 +33,7 @@ Going through the full cycle from initial idea to final submission shows you how
 
 ```
 
-Getting out from behind a screen and talking face to face with the engineers and researchers who actually build these systems was easily a highlight of the year. Nothing sharpens your thinking quite like being in a room full of people way smarter than you.
+ talking face to face with the engineers and researchers who actually build these systems was easily a highlight of the year. learnt lots of cool ideas from really smart people.
 
 ```
 

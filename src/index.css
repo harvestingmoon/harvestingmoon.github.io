@@ -123,6 +123,21 @@ p { margin-bottom: 12px; }
 .post-body h1 { font-size: 20px; font-weight: 700; margin: 32px 0 10px; }
 .post-body h2 { font-size: 16px; text-transform: none; letter-spacing: 0; color: var(--fg); margin: 28px 0 10px; padding-bottom: 0; border: none; }
 .post-body h3 { font-size: 15px; font-weight: 600; margin: 22px 0 8px; }
+/* "back to contents" control injected into each section heading (src/components/PostContents.jsx) */
+.post-body .to-contents {
+  float: right;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--muted);
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+.post-body .to-contents:hover { color: var(--accent); }
 /* clicking a figure opens it full screen (src/components/Blog.jsx) */
 .post-body img { cursor: zoom-in; }
 .lightbox {

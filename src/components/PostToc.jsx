@@ -17,8 +17,9 @@ export default function PostToc({ bodyRef, slug }) {
     if (!el) return;
     const headings = Array.from(el.querySelectorAll('h2, h3'));
     const used = new Set();
+    const label = (h) => h.innerText.replace('↑ contents', '').trim();
     const ids = headings.map((h, i) => {
-      const base = slugify(h.innerText) || `section-${i}`;
+      const base = slugify(label(h)) || `section-${i}`;
       let id = base;
       let n = 2;
       while (used.has(id)) id = `${base}-${n++}`;
